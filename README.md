@@ -1,5 +1,7 @@
 # DimWithHole
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 一个用于Unity UI系统的高级遮罩系统，支持创建带有圆形或矩形镂空区域的半透明遮罩层，通常用于教程引导、UI高亮等场景。
 
 ## 功能特性
